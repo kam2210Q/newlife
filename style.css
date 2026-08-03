@@ -1,0 +1,377 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+    color:white;
+    overflow-x:hidden;
+
+}
+
+@keyframes bg{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+.hero h3{
+
+font-size:28px;
+
+margin-bottom:15px;
+
+animation:fadeDown 1s;
+
+}
+
+.hero h1{
+
+font-size:75px;
+
+font-family:'Dancing Script',cursive;
+
+margin-bottom:20px;
+
+text-shadow:0 0 20px white;
+
+animation:zoom 1.2s;
+
+}
+
+.hero p{
+
+max-width:750px;
+
+font-size:20px;
+
+line-height:1.8;
+
+margin-bottom:35px;
+
+}
+
+button{
+
+padding:16px 40px;
+
+font-size:18px;
+
+border:none;
+
+border-radius:40px;
+
+cursor:pointer;
+
+background:white;
+
+color:#ff3d68;
+
+font-weight:bold;
+
+transition:.4s;
+
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+background:#ff3d68;
+
+color:white;
+
+}
+
+.hidden-message{
+
+width:90%;
+
+max-width:900px;
+
+margin:100px auto;
+
+padding:40px;
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(15px);
+
+border-radius:25px;
+
+display:none;
+
+animation:show 1s;
+
+}
+
+.hidden-message h2{
+
+font-size:42px;
+
+text-align:center;
+
+margin-bottom:25px;
+
+font-family:'Dancing Script',cursive;
+
+}
+
+.hidden-message p{
+
+font-size:20px;
+
+line-height:2;
+
+text-align:center;
+
+}
+
+footer{
+
+padding:30px;
+
+text-align:center;
+
+font-size:18px;
+
+margin-top:70px;
+
+}
+
+@keyframes zoom{
+
+from{
+
+transform:scale(.5);
+
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+@keyframes fadeDown{
+
+from{
+
+opacity:0;
+
+transform:translateY(-60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes show{
+
+from{
+
+opacity:0;
+
+transform:translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* Floating Hearts */
+
+.hearts{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+}
+
+.hearts span{
+
+position:absolute;
+
+bottom:-50px;
+
+font-size:25px;
+
+animation:float 8s linear infinite;
+
+opacity:.8;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0) rotate(0deg);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:52px;
+
+}
+
+.hero p{
+
+font-size:17px;
+
+}
+
+.hidden-message{
+
+padding:25px;
+
+}
+
+.hidden-message h2{
+
+font-size:34px;
+
+}
+
+.hidden-message p{
+
+font-size:17px;
+
+}
+
+}
+/* Reasons Section */
+
+.reasons{
+
+padding:100px 20px;
+
+text-align:center;
+
+}
+
+.reasons h2{
+
+font-size:45px;
+
+margin-bottom:40px;
+
+font-family:'Dancing Script',cursive;
+
+}
+
+.reason-box{
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(12px);
+
+padding:40px;
+
+max-width:700px;
+
+margin:auto;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+}
+
+.reason-box h1{
+
+font-size:38px;
+
+color:white;
+
+transition:.5s;
+
+}
